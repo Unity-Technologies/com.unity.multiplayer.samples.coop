@@ -89,6 +89,7 @@ Material:
     - Boolean_f3c76e1f79d04ab0a9f91a5dd13e3822: 0
     - _AlphaClip: 0
     - _AlphaCutoff: 0.5
+    - _AlphaToMask: 0
     - _Blend: 0
     - _BlendOp: 0
     - _BumpScale: 1
@@ -101,11 +102,13 @@ Material:
     - _Cull: 2
     - _CullMode: 0
     - _Cutoff: 0.5
+    - _Depth_Blend: 0
     - _DistortionBlend: 0.5
     - _DistortionEnabled: 0
     - _DistortionStrength: 1
     - _DistortionStrengthScaled: 0.1
     - _DstBlend: 10
+    - _DstBlendAlpha: 10
     - _EmissionEnabled: 0
     - _EnvironmentReflections: 1
     - _FlipbookBlending: 0
@@ -122,6 +125,7 @@ Material:
     - _QueueOffset: 50
     - _ReceiveShadows: 1
     - _SampleGI: 0
+    - _ScreenSpaceReflectionsContributeTransparent: 1
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _SoftParticlesEnabled: 0
@@ -129,6 +133,7 @@ Material:
     - _SoftParticlesNearFadeDistance: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
     - _Stencil: 0
     - _StencilComp: 287.04
     - _StencilOp: 131.3
@@ -136,9 +141,11 @@ Material:
     - _StencilWriteMask: 255
     - _Surface: 1
     - _UseAlpha: 0
+    - _UseSoftParticles: 0
     - _UseUIAlphaClip: 0
     - _Use_alpha: 0
     - _WorkflowMode: 1
+    - _WritesColor: 1
     - _ZTest: 4
     - _ZWrite: 0
     - _ZWriteControl: 0
